@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "retry-after-py"
+version = "0.1.0"
+description = "Tiny Python helpers for parsing HTTP Retry-After headers."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "MartiAble" }
+]
+requires-python = ">=3.9"
+keywords = ["http", "retry-after", "backoff", "api", "headers"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/MartiAble/retry-after-py"
+Repository = "https://github.com/MartiAble/retry-after-py"
+Issues = "https://github.com/MartiAble/retry-after-py/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/retry_after"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
